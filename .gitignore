@@ -1,0 +1,12 @@
+# Compiled executables
+test-mmul
+printing
+
+# Object files
+*.o
+
+# macOS debug symbols
+*.dSYM/
+
+# macOS metadata
+.DS_Store
