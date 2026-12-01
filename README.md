@@ -259,4 +259,4 @@ Total completed is 30.
 
 The starter code, test driver (`test-mmul.c`), and checker script were provided as part of a university systems programming course (CSE 3100). My work was completing the `TODO` sections: matrix operations, the threaded multiply, and the thread/mutex logic in the printer simulation.
 
-This repo is for **my own learning and portfolio purposes only**. If you're currently taking a similar course, please do your own work and follow your school's academic integrity policy. 🙂
+This repo is for **my own learning and portfolio purposes only**. If you're currently taking a similar course, please do your own work and follow your school's academic integrity policy.
